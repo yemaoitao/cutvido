@@ -1,0 +1,23 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# PyInstaller 生成文件
+build/
+dist/
+*.spec
+
+# 可执行文件
+*.exe
+
+# 特定文件
+ffmpeg.exe
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
